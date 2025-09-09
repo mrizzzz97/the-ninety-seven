@@ -74,3 +74,5 @@ document.querySelectorAll('.swiper-button-next, .swiper-button-prev').forEach((b
     btn.style.textShadow = 'none';
   });
 });
+
+
